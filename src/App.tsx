@@ -1,10 +1,12 @@
-import "./App.css";
+import Body from "./components/Body";
+import Head from "./components/Head";
 
 function App() {
   return (
-  <div className="flex justify-center text-3xl">
-    <h1> Wel come to my You Tube</h1>
-  </div>
+    <div>
+      <Head />
+      <Body />
+    </div>
   );
 }
 
